@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="shared.css">
+</head>
+<body class="col bg-surface" style="width: 960px; height: 540px; position: relative;">
+  <div style="width: 880px; margin: 0 40px; padding-top: 28px;" class="fit">
+    <h1 style="font-size: 48px; margin: 0; font-weight: 700; color: var(--color-surface-foreground);">Subword Tokenization</h1>
+  </div>
+
+  <div class="fill-height" style="margin: 0 60px; padding-top: 20px; padding-bottom: 30px; display: flex; flex-direction: column; justify-content: center; gap: 28px;">
+    <div>
+      <p style="font-size: 18px; margin: 0 0 12px 0; color: var(--color-surface-foreground); font-weight: 600;">Common words remain whole, rare words are split</p>
+      <p style="font-size: 16px; margin: 0; color: var(--color-muted-foreground); line-height: 1.5;">
+        Modern LLMs use subword tokenization to balance vocabulary size with flexibility.
+      </p>
+    </div>
+
+    <div style="display: flex; gap: 24px;">
+      <div style="flex: 1;">
+        <div style="background: var(--color-muted); padding: 20px; border-radius: 8px; height: 100%;">
+          <p style="font-size: 14px; margin: 0 0 12px 0; color: var(--color-muted-foreground); font-weight: 600;">COMMON WORD</p>
+          <p style="font-size: 20px; margin: 0 0 8px 0; font-family: 'Courier New', monospace;">"running"</p>
+          <p style="font-size: 14px; margin: 0; color: var(--color-muted-foreground);">→ 1 token</p>
+        </div>
+      </div>
+
+      <div style="flex: 1;">
+        <div style="background: var(--color-muted); padding: 20px; border-radius: 8px; height: 100%;">
+          <p style="font-size: 14px; margin: 0 0 12px 0; color: var(--color-muted-foreground); font-weight: 600;">RARE WORD</p>
+          <p style="font-size: 20px; margin: 0 0 8px 0; font-family: 'Courier New', monospace;">"extraordinarily"</p>
+          <p style="font-size: 14px; margin: 0; color: var(--color-muted-foreground);">→ 3 tokens</p>
+          <p style="font-size: 14px; margin: 4px 0 0 0; font-family: 'Courier New', monospace; color: var(--color-surface-foreground);">extra | ordin | arily</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

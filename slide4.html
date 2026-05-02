@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="shared.css">
+</head>
+<body class="col bg-surface" style="width: 960px; height: 540px; position: relative;">
+  <div style="width: 880px; margin: 0 40px; padding-top: 28px;" class="fit">
+    <h1 style="font-size: 48px; margin: 0; font-weight: 700; color: var(--color-surface-foreground);">Why Tokens Matter</h1>
+  </div>
+
+  <div class="fill-height" style="margin: 0 60px; padding-top: 20px; padding-bottom: 30px; display: flex; flex-direction: column; justify-content: center; gap: 20px;">
+    <div style="display: flex; gap: 16px; align-items: flex-start;">
+      <div style="width: 32px; height: 32px; background: var(--color-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 4px;">
+        <span style="color: white; font-size: 18px; font-weight: 700;">1</span>
+      </div>
+      <div style="flex: 1;">
+        <p style="font-size: 18px; margin: 0 0 6px 0; color: var(--color-surface-foreground); font-weight: 600;">Processing Unit</p>
+        <p style="font-size: 16px; margin: 0; color: var(--color-muted-foreground); line-height: 1.5;">Models process text token by token, not character by character or word by word.</p>
+      </div>
+    </div>
+
+    <div style="display: flex; gap: 16px; align-items: flex-start;">
+      <div style="width: 32px; height: 32px; background: var(--color-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 4px;">
+        <span style="color: white; font-size: 18px; font-weight: 700;">2</span>
+      </div>
+      <div style="flex: 1;">
+        <p style="font-size: 18px; margin: 0 0 6px 0; color: var(--color-surface-foreground); font-weight: 600;">Cost Measurement</p>
+        <p style="font-size: 16px; margin: 0; color: var(--color-muted-foreground); line-height: 1.5;">API pricing is typically based on the number of tokens consumed.</p>
+      </div>
+    </div>
+
+    <div style="display: flex; gap: 16px; align-items: flex-start;">
+      <div style="width: 32px; height: 32px; background: var(--color-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 4px;">
+        <span style="color: white; font-size: 18px; font-weight: 700;">3</span>
+      </div>
+      <div style="flex: 1;">
+        <p style="font-size: 18px; margin: 0 0 6px 0; color: var(--color-surface-foreground); font-weight: 600;">Context Limits</p>
+        <p style="font-size: 16px; margin: 0; color: var(--color-muted-foreground); line-height: 1.5;">Models have maximum token limits for input and output (context window).</p>
+      </div>
+    </div>
+
+    <div style="display: flex; gap: 16px; align-items: flex-start;">
+      <div style="width: 32px; height: 32px; background: var(--color-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 4px;">
+        <span style="color: white; font-size: 18px; font-weight: 700;">4</span>
+      </div>
+      <div style="flex: 1;">
+        <p style="font-size: 18px; margin: 0 0 6px 0; color: var(--color-surface-foreground); font-weight: 600;">Vocabulary Building</p>
+        <p style="font-size: 16px; margin: 0; color: var(--color-muted-foreground); line-height: 1.5;">Each token maps to a unique ID in the model's vocabulary.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

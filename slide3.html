@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="shared.css">
+</head>
+<body class="col bg-surface" style="width: 960px; height: 540px; position: relative;">
+  <div style="width: 880px; margin: 0 40px; padding-top: 28px;" class="fit">
+    <h1 style="font-size: 48px; margin: 0; font-weight: 700; color: var(--color-surface-foreground);">Tokenization Example</h1>
+  </div>
+
+  <div class="fill-height" style="margin: 0 60px; padding-top: 20px; padding-bottom: 30px; display: flex; flex-direction: column; justify-content: center; gap: 24px;">
+    <div>
+      <p style="font-size: 16px; margin: 0 0 8px 0; color: var(--color-muted-foreground); font-weight: 600;">ORIGINAL TEXT</p>
+      <p style="font-size: 24px; margin: 0; color: var(--color-surface-foreground); font-family: 'Courier New', monospace;">
+        "Hello, world!"
+      </p>
+    </div>
+
+    <div style="height: 2px; background: var(--color-border);"></div>
+
+    <div>
+      <p style="font-size: 16px; margin: 0 0 8px 0; color: var(--color-muted-foreground); font-weight: 600;">TOKENIZED</p>
+      <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+        <span style="background: var(--color-muted); padding: 12px 20px; border-radius: 6px; font-size: 20px; font-family: 'Courier New', monospace;">Hello</span>
+        <span style="background: var(--color-muted); padding: 12px 20px; border-radius: 6px; font-size: 20px; font-family: 'Courier New', monospace;">,</span>
+        <span style="background: var(--color-muted); padding: 12px 20px; border-radius: 6px; font-size: 20px; font-family: 'Courier New', monospace;">world</span>
+        <span style="background: var(--color-muted); padding: 12px 20px; border-radius: 6px; font-size: 20px; font-family: 'Courier New', monospace;">!</span>
+      </div>
+    </div>
+
+    <div>
+      <p style="font-size: 16px; margin: 0; color: var(--color-muted-foreground); line-height: 1.5;">
+        <strong>Result:</strong> 4 tokens
+      </p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+:root {
+  /* Black and white minimalist palette */
+  --color-surface: #ffffff;
+  --color-surface-foreground: #000000;
+
+  --color-primary: #000000;
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #f8f8f8;
+  --color-secondary-foreground: #000000;
+
+  --color-muted: #f0f0f0;
+  --color-muted-foreground: #666666;
+  --color-accent: #f0f0f0;
+  --color-accent-foreground: #000000;
+  --color-border: #e0e0e0;
+
+  /* Typography - Minimalist */
+  --font-family-display: Arial, Helvetica, sans-serif;
+  --font-weight-display: 700;
+
+  --font-family-content: Arial, Helvetica, sans-serif;
+  --font-weight-content: 400;
+  --font-size-content: 18px;
+  --line-height-content: 1.5;
+
+  /* Spacing */
+  --spacing: 0.25rem;
+  --gap: calc(var(--spacing) * 5);
+  --radius: 0.5rem;
+  --radius-pill: 999em;
+}

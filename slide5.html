@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="shared.css">
+</head>
+<body class="col bg-surface" style="width: 960px; height: 540px; position: relative;">
+  <div style="width: 880px; margin: 0 40px; padding-top: 28px;" class="fit">
+    <h1 style="font-size: 48px; margin: 0; font-weight: 700; color: var(--color-surface-foreground);">How Tokenization Works</h1>
+  </div>
+
+  <div class="fill-height" style="margin: 0 60px; padding-top: 20px; padding-bottom: 30px; display: flex; flex-direction: column; justify-content: center; gap: 16px;">
+    <div style="background: var(--color-muted); padding: 20px; border-radius: 8px;">
+      <p style="font-size: 14px; margin: 0 0 8px 0; color: var(--color-muted-foreground); font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Step 1</p>
+      <p style="font-size: 18px; margin: 0 0 6px 0; color: var(--color-surface-foreground); font-weight: 600;">Text Input</p>
+      <p style="font-size: 15px; margin: 0; color: var(--color-surface-foreground); line-height: 1.5;">Raw text is received as a string of characters.</p>
+    </div>
+
+    <div style="background: var(--color-muted); padding: 20px; border-radius: 8px;">
+      <p style="font-size: 14px; margin: 0 0 8px 0; color: var(--color-muted-foreground); font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Step 2</p>
+      <p style="font-size: 18px; margin: 0 0 6px 0; color: var(--color-surface-foreground); font-weight: 600;">Tokenizer Algorithm</p>
+      <p style="font-size: 15px; margin: 0; color: var(--color-surface-foreground); line-height: 1.5;">A tokenizer splits the text into chunks using learned patterns (e.g., BPE, WordPiece).</p>
+    </div>
+
+    <div style="background: var(--color-muted); padding: 20px; border-radius: 8px;">
+      <p style="font-size: 14px; margin: 0 0 8px 0; color: var(--color-muted-foreground); font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Step 3</p>
+      <p style="font-size: 18px; margin: 0 0 6px 0; color: var(--color-surface-foreground); font-weight: 600;">Token IDs</p>
+      <p style="font-size: 15px; margin: 0; color: var(--color-surface-foreground); line-height: 1.5;">Each token is converted to a unique numerical ID from the vocabulary.</p>
+    </div>
+
+    <div style="background: var(--color-primary); padding: 20px; border-radius: 8px;">
+      <p style="font-size: 14px; margin: 0 0 8px 0; color: rgba(255,255,255,0.7); font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Step 4</p>
+      <p style="font-size: 18px; margin: 0 0 6px 0; color: #ffffff; font-weight: 600;">Model Processing</p>
+      <p style="font-size: 15px; margin: 0; color: #ffffff; line-height: 1.5;">Token IDs are fed into the neural network for processing.</p>
+    </div>
+  </div>
+</body>
+</html>

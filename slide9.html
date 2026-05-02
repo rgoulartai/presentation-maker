@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="shared.css">
+</head>
+<body class="col bg-surface" style="width: 960px; height: 540px; position: relative;">
+  <div style="width: 880px; margin: 0 40px; padding-top: 28px;" class="fit">
+    <h1 style="font-size: 48px; margin: 0; font-weight: 700; color: var(--color-surface-foreground);">Special Tokens</h1>
+  </div>
+
+  <div class="fill-height" style="margin: 0 60px; padding-top: 20px; padding-bottom: 30px; display: flex; flex-direction: column; justify-content: center; gap: 18px;">
+    <div>
+      <p style="font-size: 16px; margin: 0 0 12px 0; color: var(--color-muted-foreground);">
+        Models use special tokens to mark structural information
+      </p>
+    </div>
+
+    <div style="display: flex; gap: 12px; align-items: flex-start;">
+      <div style="width: 6px; height: 6px; background: var(--color-primary); border-radius: 50%; margin-top: 10px; flex-shrink: 0;"></div>
+      <div style="flex: 1;">
+        <p style="font-size: 18px; margin: 0 0 4px 0; color: var(--color-surface-foreground); font-weight: 600;">[START] / [END]</p>
+        <p style="font-size: 15px; margin: 0; color: var(--color-muted-foreground); line-height: 1.5;">Mark the beginning and end of sequences</p>
+      </div>
+    </div>
+
+    <div style="display: flex; gap: 12px; align-items: flex-start;">
+      <div style="width: 6px; height: 6px; background: var(--color-primary); border-radius: 50%; margin-top: 10px; flex-shrink: 0;"></div>
+      <div style="flex: 1;">
+        <p style="font-size: 18px; margin: 0 0 4px 0; color: var(--color-surface-foreground); font-weight: 600;">[PAD]</p>
+        <p style="font-size: 15px; margin: 0; color: var(--color-muted-foreground); line-height: 1.5;">Padding token for batch processing of different length sequences</p>
+      </div>
+    </div>
+
+    <div style="display: flex; gap: 12px; align-items: flex-start;">
+      <div style="width: 6px; height: 6px; background: var(--color-primary); border-radius: 50%; margin-top: 10px; flex-shrink: 0;"></div>
+      <div style="flex: 1;">
+        <p style="font-size: 18px; margin: 0 0 4px 0; color: var(--color-surface-foreground); font-weight: 600;">[UNK]</p>
+        <p style="font-size: 15px; margin: 0; color: var(--color-muted-foreground); line-height: 1.5;">Unknown token for text not in the vocabulary</p>
+      </div>
+    </div>
+
+    <div style="display: flex; gap: 12px; align-items: flex-start;">
+      <div style="width: 6px; height: 6px; background: var(--color-primary); border-radius: 50%; margin-top: 10px; flex-shrink: 0;"></div>
+      <div style="flex: 1;">
+        <p style="font-size: 18px; margin: 0 0 4px 0; color: var(--color-surface-foreground); font-weight: 600;">[SEP]</p>
+        <p style="font-size: 15px; margin: 0; color: var(--color-muted-foreground); line-height: 1.5;">Separator token for distinguishing different parts of input</p>
+      </div>
+    </div>
+
+    <div style="display: flex; gap: 12px; align-items: flex-start;">
+      <div style="width: 6px; height: 6px; background: var(--color-primary); border-radius: 50%; margin-top: 10px; flex-shrink: 0;"></div>
+      <div style="flex: 1;">
+        <p style="font-size: 18px; margin: 0 0 4px 0; color: var(--color-surface-foreground); font-weight: 600;">[CLS]</p>
+        <p style="font-size: 15px; margin: 0; color: var(--color-muted-foreground); line-height: 1.5;">Classification token for sentence-level tasks</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Generated presentations
+*.pptx
+*.pdf
+*.jpg
+*.png
+
+# IDE and editor files
+.claude/
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+.next/
+venv/
+__pycache__/
